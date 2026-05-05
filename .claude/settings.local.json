@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"i:\\\\alarm2\" status)",
+      "Bash(git -C \"i:\\\\alarm2\" log --oneline -5)"
+    ]
+  }
+}
